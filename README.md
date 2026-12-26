@@ -1,11 +1,19 @@
-# NANO Ada Integration Kit
+# NANO GPT-Ada Integrations
 
-An independent, experimental toolkit for orchestrating and evaluating AI-assisted workflows with explicit authorization, reproducible evidence, adaptive reasoning and recoverable checkpoints.
+**GPT-Ada integration, adaptive reasoning, dependency orchestration and benchmark engineering for current GPT models.**
 
-**Status:** development and independent review. This repository is not an official OpenAI product, implementation of proprietary model weights, access grant, benchmark-parity claim, or certification.
+NANO GPT-Ada Integrations is an independent, experimental engineering project that studies publicly documented GPT-Ada methods and integrates relevant skills, tools, MCP connectors, software dependencies, agent orchestration, verification and evaluation workflows into currently accessible GPT models.
+
+## Benchmark objective
+
+Our goal is to investigate whether existing GPT models, combined with these external engineering methods, can approach or match published GPT-Ada benchmark levels on comparable, authorized tasks. We will measure baseline versus integrated configurations using paired workloads, explicit resource budgets, reproducible evidence, independent verification and uncertainty reporting. Benchmark parity is a research target, not an established result.
+
+This project does not contain proprietary GPT-Ada model weights, claim official OpenAI affiliation, unlock restricted model access, or certify performance. Results must be measured against appropriately comparable benchmarks rather than inferred from tooling or configuration alone.
 
 ## Integration scope
 
+- Current GPT model routing and adaptive reasoning allocation
+- NANO skills, dependencies, tools, plugins and MCP integration
 - Authorization, identity and resource boundaries
 - Host sandboxing, least-privilege tools and approval gates
 - Workload inventory, routing and paired evaluation
@@ -15,6 +23,6 @@ An independent, experimental toolkit for orchestrating and evaluating AI-assiste
 - Controlled acceptance, rollout and stop criteria
 - Reproducible evidence and publication review
 
-The first public checkpoint is documentation-only. Implementation source is undergoing security, privacy and redistribution review. Do not treat this repository as an installation package or a production enforcement boundary.
+**Status:** documentation and independent offline review are public. Implementation source is undergoing security, privacy and redistribution review. Do not treat this repository as an installation package or production enforcement boundary.
 
-Start with the [integration roadmap](docs/integration-roadmap.md) and [verification and release gates](docs/verification.md). See [security](SECURITY.md) for safe testing boundaries.
+Start with the [integration roadmap](docs/integration-roadmap.md), [verification and release gates](docs/verification.md), and [security guidance](SECURITY.md).

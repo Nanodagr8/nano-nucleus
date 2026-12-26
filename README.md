@@ -1,8 +1,8 @@
-# NANO GPT-Ada Integrations
+# NANO Agent Integration Kit
 
-**GPT-Ada integration, adaptive reasoning, dependency orchestration and benchmark engineering for current GPT models.**
+**Independent agent integration, adaptive reasoning, dependency orchestration and benchmark engineering for current GPT models, with published GPT-Ada evaluations as a research reference.**
 
-NANO GPT-Ada Integrations is an independent, experimental engineering project that studies publicly documented GPT-Ada methods and integrates relevant skills, tools, MCP connectors, software dependencies, agent orchestration, verification and evaluation workflows into currently accessible GPT models.
+NANO Agent Integration Kit is an independent, experimental engineering project that studies publicly documented GPT-Ada evaluation findings and integrates relevant skills, tools, MCP connectors, software dependencies, agent orchestration, verification and evaluation workflows into currently accessible GPT models.
 
 ## Benchmark objective
 

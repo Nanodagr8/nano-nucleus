@@ -31,3 +31,5 @@ Start with the [integration roadmap](docs/integration-roadmap.md), [verification
 
 - [Benchmark roadmap and evaluation protocol](docs/benchmark-roadmap.md)
 - [System architecture and proposed cloud deployment](docs/architecture.md)
+
+Contributions are welcome through reviewed pull requests; see [Contributing](CONTRIBUTING.md).

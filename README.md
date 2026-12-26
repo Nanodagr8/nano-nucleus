@@ -26,3 +26,8 @@ This project does not contain proprietary GPT-Ada model weights, claim official 
 **Status:** documentation and independent offline review are public. Implementation source is undergoing security, privacy and redistribution review. Do not treat this repository as an installation package or production enforcement boundary.
 
 Start with the [integration roadmap](docs/integration-roadmap.md), [verification and release gates](docs/verification.md), and [security guidance](SECURITY.md).
+
+## Research and architecture
+
+- [Benchmark roadmap and evaluation protocol](docs/benchmark-roadmap.md)
+- [System architecture and proposed cloud deployment](docs/architecture.md)

@@ -29,6 +29,19 @@ For the 78-question set, the descriptive Wilson 95% interval is **91.12%–99.29
 
 The tool-assisted exercise included local verification where applicable. Two worker receipts were reviewed; another worker's evidence consisted of captured output only. One import failure occurred. Tool execution was therefore not independently verified for every question. The assigned reasoning route was Astra 6.2 Ultra, but the effective runtime model was not independently attested.
 
+## Matched MMLU-Pro physics pilot
+
+A separate educational pilot used the same fixed 24-question sample in both conditions, drawn from the 1,299 physics test rows of MMLU-Pro at the pinned dataset revision cited below.
+
+| Condition | Correct / total | Accuracy |
+|---|---:|---:|
+| Closed-book baseline | 23/24 | 95.83% |
+| NANO Ada-assisted | 22/24 | 91.67% |
+
+The matched aggregate outcomes were 22 correct in both conditions, 1 wrong in both, 1 correct only in the baseline, and 0 correct only in the assisted condition. The descriptive two-sided exact McNemar test gives **p = 1.0** (one discordant pair). This is not evidence of an improvement or of equivalence. One changed response was reported to involve equivalent answer options; the original published key was preserved for scoring.
+
+The assisted condition reported 14/14 self-derived calculation checks, and the native execution receipt's hash was verified. Those checks do not establish the correctness of every answer. The assigned route was Astra 6.2 Ultra, but the effective model was not independently attested and model token use was not observed. The conditions used different workers on the same small public sample, so the comparison cannot isolate a causal impact of NANO Ada. There is no directly comparable standalone GPT-Ada result for this protocol, and no claim of technology reconstruction.
+
 ## Interpretation and limitations
 
 OpenAI's [GPT-Ada system-card addendum, Table 2 and Section 2.1.1.1.1](https://deploymentsafety.openai.com/gpt-ada) reports 96.97% accuracy on the full, 198-question GPQA Diamond subset, which spans biology, chemistry, and physics and was evaluated without external tools. The addendum also explains that the reported model results are from its own evaluation settings.
@@ -42,5 +55,7 @@ External references checked on 2027-01-01:
 - Rein, D., et al. (2023). [GPQA: A Graduate-Level Google-Proof Q&A Benchmark](https://arxiv.org/abs/2311.12022).
 - [GPQA author repository, pinned revision 56686c06f5e19865c153de0fdb11be3890014df7](https://github.com/idavidrein/gpqa/tree/56686c06f5e19865c153de0fdb11be3890014df7). The [author dataset card](https://huggingface.co/datasets/Idavidrein/gpqa/blob/main/README.md) identifies the dataset's CC BY 4.0 license and requests that examples not be posted publicly. The repository's [code license at the pinned revision](https://github.com/idavidrein/gpqa/blob/56686c06f5e19865c153de0fdb11be3890014df7/LICENSE) is MIT.
 - OpenAI. [Addendum to GPT-6.3 Astra System Card: GPT-Ada](https://deploymentsafety.openai.com/gpt-ada), Table 2 and Section 2.1.1.1.1.
+
+- Wang, Y., et al. (2024). [MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark](https://arxiv.org/abs/2406.01574). The project used the [TIGER-Lab MMLU-Pro dataset, pinned revision b189ec765aa7ed75c8acfea42df31fdae71f97be](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro/tree/b189ec765aa7ed75c8acfea42df31fdae71f97be); the [authors' dataset card](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro/blob/main/README.md) lists 1,299 physics questions. The pinned revision is project-recorded provenance; the public dataset card and publication were consulted for this update.
 
 The local measurements and subset scores are independently conducted project observations; the external references do not validate those observations. No question text, answers, predictions, item-level grades, source code, private records, or credentials are reproduced here.

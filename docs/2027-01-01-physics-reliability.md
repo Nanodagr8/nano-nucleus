@@ -42,6 +42,19 @@ The matched aggregate outcomes were 22 correct in both conditions, 1 wrong in bo
 
 The assisted condition reported 14/14 self-derived calculation checks, and the native execution receipt's hash was verified. Those checks do not establish the correctness of every answer. The assigned route was Astra 6.2 Ultra, but the effective model was not independently attested and model token use was not observed. The conditions used different workers on the same small public sample, so the comparison cannot isolate a causal impact of NANO Ada. There is no directly comparable standalone GPT-Ada result for this protocol, and no claim of technology reconstruction.
 
+## Matched SciBench numerical physics pilot
+
+A further educational pilot used the same fixed 16 publicly released textbook cases in both conditions: 8 classical mechanics and 8 thermodynamics. Numerical answers were scored with the 5% relative-error tolerance described in [SciBench (Wang, et al., 2024), Section 4.1](https://openreview.net/pdf/f01ff34c47fce2b00692fa8e05514f1f676bc4ee.pdf#page=5).
+
+| Condition | Correct / total | Accuracy |
+|---|---:|---:|
+| Closed-book baseline | 13/16 | 81.25% |
+| NANO Ada-assisted | 14/16 | 87.50% |
+
+The matched aggregate outcomes were 13 correct in both conditions, 2 wrong in both, 0 correct only in the baseline, and 1 correct only in the assisted condition. The sole discordant result was a baseline abstention; the assisted response was conditional on a physical assumption. The descriptive two-sided exact McNemar test gives **p = 1.0**. Neither a causal improvement nor equivalence is established.
+
+Five groups of actual Ada calculation checks were reported, and the native receipt's hash was verified. These checks do not prove every answer. The assigned route was Astra 6.2 Ultra; effective runtime model identity was not independently attested. Different specialists answered the same small fixed sample. Model tokens and model CPU compute were not measured. This is neither a full SciBench evaluation nor a comparable GPT-Ada result, and does not establish a gain caused by the skill or recreation of any proprietary technology.
+
 ## Interpretation and limitations
 
 OpenAI's [GPT-Ada system-card addendum, Table 2 and Section 2.1.1.1.1](https://deploymentsafety.openai.com/gpt-ada) reports 96.97% accuracy on the full, 198-question GPQA Diamond subset, which spans biology, chemistry, and physics and was evaluated without external tools. The addendum also explains that the reported model results are from its own evaluation settings.
@@ -57,5 +70,7 @@ External references checked on 2027-01-01:
 - OpenAI. [Addendum to GPT-6.3 Astra System Card: GPT-Ada](https://deploymentsafety.openai.com/gpt-ada), Table 2 and Section 2.1.1.1.1.
 
 - Wang, Y., et al. (2024). [MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark](https://arxiv.org/abs/2406.01574). The project used the [TIGER-Lab MMLU-Pro dataset, pinned revision b189ec765aa7ed75c8acfea42df31fdae71f97be](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro/tree/b189ec765aa7ed75c8acfea42df31fdae71f97be); the [authors' dataset card](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro/blob/main/README.md) lists 1,299 physics questions. The pinned revision is project-recorded provenance; the public dataset card and publication were consulted for this update.
+
+- Wang, X., et al. (2024). [SciBench: Evaluating College-Level Scientific Problem-Solving Abilities of Large Language Models](https://proceedings.mlr.press/v235/wang24z.html), PMLR 235, 50622–50649; [paper, Section 4.1](https://openreview.net/pdf/f01ff34c47fce2b00692fa8e05514f1f676bc4ee.pdf#page=5) specifies the 5% numerical relative-error tolerance. The [author repository's original textbook dataset, pinned revision e14e0ca3d3db0f02928a18d435b9c3d15656a7c5](https://github.com/mandyyyyii/scibench/tree/e14e0ca3d3db0f02928a18d435b9c3d15656a7c5/dataset/original) is project-recorded provenance; the publication was consulted for this update.
 
 The local measurements and subset scores are independently conducted project observations; the external references do not validate those observations. No question text, answers, predictions, item-level grades, source code, private records, or credentials are reproduced here.

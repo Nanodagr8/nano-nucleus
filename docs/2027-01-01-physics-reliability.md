@@ -59,7 +59,7 @@ Five groups of actual Ada calculation checks were reported, and the native recei
 
 OpenAI's [GPT-Ada system-card addendum, Table 2 and Section 2.1.1.1.1](https://deploymentsafety.openai.com/gpt-ada) reports 96.97% accuracy on the full, 198-question GPQA Diamond subset, which spans biology, chemistry, and physics and was evaluated without external tools. The addendum also explains that the reported model results are from its own evaluation settings.
 
-The physics-only pilots above do not use that same dataset or protocol, and there was no direct access to GPT-Ada. The numerical proximity of the reported accuracies does not establish parity, superiority, a comparative model result, or reconstruction of any proprietary technology. The local skill's 36 deterministic controls are a reliability check, not a model intelligence benchmark.
+The physics-only pilots above do not use that same dataset or protocol, and there was no direct access to GPT-Ada. The numerical proximity of the reported accuracies does not establish parity, superiority, a comparative model result, or reconstruction of any proprietary technology. The local skill's 36 runs of six deterministic controls are a reliability check, not a model intelligence benchmark.
 
 ## Sources and provenance
 
